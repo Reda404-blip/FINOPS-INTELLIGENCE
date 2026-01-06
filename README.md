@@ -25,8 +25,16 @@ No AI keys or third-party model credentials are required to run or understand th
 
 ## Screenshots
 
-![Finance Overview](assets/screenshots/finance-overview.svg)
-![Variance Analysis](assets/screenshots/variance-analysis.svg)
+![Image 1](assets/screenshots/1.png)
+![Image 2](assets/screenshots/2.png)
+![Image 3](assets/screenshots/3.png)
+![Image 4](assets/screenshots/4.png)
+![Image 5](assets/screenshots/5.png)
+![Image 6](assets/screenshots/6.png)
+![Image 7](assets/screenshots/7.png)
+![Image 8](assets/screenshots/8.png)
+![Image 9](assets/screenshots/9.png)
+![Image 10](assets/screenshots/10.png)
 
 ## Installation
 
